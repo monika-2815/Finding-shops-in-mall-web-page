@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  background-color: #0066cc;
+  color: white;
+  padding: 20px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+header input,
+header select {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+}
+
+header input {
+  width: 60%;
+  max-width: 400px;
+}
+
+header select {
+  background-color: white;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.shop-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 30px;
+  gap: 20px;
+}
+
+.shop {
+  background-color: white;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s;
+}
+
+.shop:hover {
+  transform: scale(1.05);
+}
+
+.shop img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.shop h3 {
+  color: #0066cc;
+  margin: 10px 0 5px;
+}
+
+footer {
+  text-align: center;
+  background-color: #0066cc;
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+    
